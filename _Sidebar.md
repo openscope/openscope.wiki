@@ -1,4 +1,4 @@
-[Home](index)  
+[Home](/)  
 [Command Reference](command-reference)  
 => [*Aircraft*](aircraft-command-reference)  
 => [*Scope*](scope-command-reference)  
