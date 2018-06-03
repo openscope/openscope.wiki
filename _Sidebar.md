@@ -1,5 +1,1 @@
-[Home](home)  
-[Command Reference](command-reference)  
-=> [*Aircraft*](aircraft-command-reference)  
-=> [*Scope*](scope-command-reference)  
-[`airport.json`](Airport.json)
+[Home](home)
