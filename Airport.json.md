@@ -533,7 +533,7 @@ _At least one `spawnPattern` is required to get aircraft populating into the app
 ```
 Contains the parameters used to determine how and where aircraft are spawned into the simulation.  At least one `spawnPattern` is required so that aircraft can be added to the simulation.
 
-_see [spawnPatternReadme.md](documentation/spawnPatternReadme.md) for more detailed descriptions on data shape and format of a spawnPattern_
+_see [spawnPatternReadme.md](../../tree/develop/documentation/spawnPatternReadme.md) for more detailed descriptions on data shape and format of a spawnPattern_
 
 
 ### maps
